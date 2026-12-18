@@ -1,12 +1,27 @@
 # Product.mania — PERN Store
 
-Product.mania is a full-stack online retail store built with the PERN stack:
-PostgreSQL, Express.js, React, and Node.js. Customers can browse and filter a
-product catalog, register or log in, maintain a server-synchronized cart, and
-place orders using a clearly labelled mock checkout.
+Product.mania is my Web Engineering course assignment: a full-stack online
+retail store built with the PERN stack (PostgreSQL, Express.js, React, and
+Node.js). Customers can browse and filter a product catalog, register or log
+in, maintain a server-synchronized cart, and place orders using a clearly
+labelled mock checkout.
 
 This repository contains the complete application source, PostgreSQL schema
-and sample catalog, setup instructions, and the [submission PDF](./Pern_Store_Submission.pdf).
+and sample catalog, setup instructions, and [Pern_Store.pdf](./Pern_Store.pdf),
+an explanatory presentation of the application and its workflows.
+
+## Course assignment context
+
+The project implements the online retail scenario assigned in the Web
+Engineering course. Its required areas are routing, Redux state management,
+product search/filtering/table features, PostgreSQL-backed product and cart
+APIs, authenticated cart management, and mock checkout with order
+confirmation.
+
+The PDF is a visual explanation aid for presenting what the application does.
+It contains an overview and screenshots; the complete, editable source code
+and database schema are provided in this repository rather than repeated in
+the PDF.
 
 ## Features
 
@@ -88,7 +103,7 @@ Pern-Store/
 │   └── package.json
 ├── package.json              # Starts both development servers
 ├── README.md
-└── Pern_Store_Submission.pdf
+└── Pern_Store.pdf             # Explanatory overview and app screenshots
 ```
 
 `backend/.env` is intentionally excluded from Git. Never commit database
